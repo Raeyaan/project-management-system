@@ -3,9 +3,8 @@ spring:
     url: jdbc:h2:mem:project-management-system
     username: sa
     password:
-    driverClassName: org.h2.Driver
+    driver-class-name: org.h2.Driver
   jpa:
-    database-platform: org.hibernate.dialect.H2Dialect
     hibernate:
       ddl-auto: create-drop
   h2:
@@ -15,11 +14,9 @@ spring:
   thymeleaf:
     cache: false
   mvc:
-    hidden method:
+    hiddenmethod:
       filter:
         enabled: true
-
-
 
 server:
   port: 8080

@@ -44,17 +44,17 @@ public class DataInitializer implements CommandLineRunner {
                 Client.builder()
                         .name("Client A")
                         .email("client.a@example.com")
-                        .contactNumber("1234567890")
+                        .contactNumber("123-456-7890")
                         .build(),
                 Client.builder()
                         .name("Client B")
                         .email("client.b@example.com")
-                        .contactNumber("0987654321")
+                        .contactNumber("098-765-4321")
                         .build(),
                 Client.builder()
                         .name("Client C")
                         .email("client.c@example.com")
-                        .contactNumber("1122334455")
+                        .contactNumber("112-233-4455")
                         .build()
                 // Add more clients as needed
         );
